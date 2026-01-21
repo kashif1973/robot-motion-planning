@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Robot Motion Planning Algorithms Comparison"
+authors:
+  - family-names: "Khalid"
+    given-names: "Kashif"
+    orcid: "https://orcid.org/0000-0001-8480-6869"  # If you have ORCID
+  - family-names: "Ayaz"
+    given-names: "Yasar"
+doi: "10.5281/zenodo.XXXXXXX"  # Will be filled after Zenodo upload
+version: "1.0.0"
+date-released: "2026-01-20"
+repository-code: "https://github.com/yourusername/robot-motion-planning"
+url: "https://doi.org/10.5281/zenodo.XXXXXXX"
+license: MIT
+abstract: "A comprehensive GUI application for comparing 15+ robot motion planning algorithms with visualization, performance metrics, and data export capabilities."
+keywords:
+  - robotics
+  - motion-planning
+  - path-planning
+  - rrt
+  - a-star
+  - simulated-annealing
+  - python
+  - gui
