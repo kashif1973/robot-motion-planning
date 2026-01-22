@@ -1,0 +1,16 @@
+# Create comprehensive citation file
+@'
+# How to Cite This Software
+
+## BibTeX
+```bibtex
+@software{khalid_robot_motion_2024,
+  author       = {Khalid, Kashif},
+  title        = {{Robot Motion Planning Algorithms Comparison}},
+  month        = jan,
+  year         = 2024,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.18334371},
+  url          = {https://doi.org/10.5281/zenodo.18334371}
+}
