@@ -8,13 +8,13 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="robot-motion-planning",
-    version="1.0.0",
-    author="Your Name",
-    author_email="your.email@example.com",
+    version="1.0.2",
+    author="Kashif Khalid",
+    author_email="kkhalid.pg@smme.edu.pk",
     description="A comprehensive GUI for comparing robot motion planning algorithms",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/robot-motion-planning",
+    url="https://github.com/kashif1973/robot-motion-planning",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     classifiers=[

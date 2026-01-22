@@ -11,7 +11,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/robot-motion-planning.git
+git clone https://github.com/kashif1973/robot-motion-planning.git
 cd robot-motion-planning
 
 # Install in development mode
@@ -22,7 +22,7 @@ pip install robot-motion-planning
 
 ## Method 3: Manual Installation
 # Clone repository
-git clone https://github.com/yourusername/robot-motion-planning.git
+git clone https://github.com/kashif1973/robot-motion-planning.git
 cd robot-motion-planning
 
 # Install dependencies
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 python setup.py install
 
 ## For development and contributions:
-git clone https://github.com/yourusername/robot-motion-planning.git
+git clone https://github.com/kashif1973/robot-motion-planning.git
 cd robot-motion-planning
 
 # Create virtual environment (optional but recommended)
