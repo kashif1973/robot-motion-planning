@@ -1,3 +1,5 @@
+﻿[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18334371.svg)](https://doi.org/10.5281/zenodo.18334371)
+
 # Robot Motion Planning Algorithms Comparison
 
 ## Description
@@ -19,7 +21,7 @@ A comprehensive GUI application for comparing 15+ robot motion planning algorith
 ## Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/robot-motion-planning.git
+git clone https://github.com/kashif1973/robot-motion-planning.git
 cd robot-motion-planning
 
 # Install dependencies

@@ -5,13 +5,13 @@ authors:
   - family-names: "Khalid"
     given-names: "Kashif"
     orcid: "https://orcid.org/0000-0001-8480-6869"  # If you have ORCID
-  - family-names: "Ayaz"
-    given-names: "Yasar"
-doi: "10.5281/zenodo.XXXXXXX"  # Will be filled after Zenodo upload
-version: "1.0.0"
-date-released: "2026-01-20"
-repository-code: "https://github.com/yourusername/robot-motion-planning"
-url: "https://doi.org/10.5281/zenodo.XXXXXXX"
+    affiliation: "Department of Robotics and Artificial Intelligence, NUST, Pakistan"
+    email: "kkhalid.pg@smme.edu.pk"
+doi: "10.5281/zenodo.18334371"  # Will be filled after Zenodo upload
+version: "1.0.2"
+date-released: "2026-01-22"
+repository-code: "https://github.com/kashif1973/robot-motion-planning" # Link to GitHub repo
+url: "https://doi.org/10.5281/zenodo.18334371"  # Link to Zenodo record
 license: MIT
 abstract: "A comprehensive GUI application for comparing 15+ robot motion planning algorithms with visualization, performance metrics, and data export capabilities."
 keywords:
